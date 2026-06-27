@@ -1,0 +1,186 @@
+/* ===== POLICE PERSONNALISÉE (Kola, téléchargée depuis Fontshare) ===== */
+@font-face {
+    font-family: 'Kola';
+    src: url('fonts/Kola_Complete/Kola-Regular.woff2') format('woff2');
+    font-weight: 400;
+}
+ 
+@font-face {
+    font-family: 'Zodiak';
+    src: url('fonts/Zodiak_Complete/Zodiak-Regular.woff2') format('woff2');
+    font-weight: 400;
+}
+ 
+@font-face {
+    font-family: 'Zodiak';
+    src: url('fonts/Zodiak_Complete/Zodiak-Bold.woff2') format('woff2');
+    font-weight: bold;
+}
+
+ 
+/* ===== RESET & BASE ===== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+ 
+body {
+    font-family: 'Zodiak', Arial, sans-serif;
+    line-height: 1.6;
+    color: #222;
+    background-image: 
+    url('images/fond.png');
+    background-size: cover;
+    background-position: center;
+
+    
+}
+
+
+/* ===== NAVIGATION ===== */
+header {
+    position: sticky;
+    top: 0;
+    padding: 2rem;
+    z-index: 100;
+    
+
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 1rem 1.5rem;
+    background-color: #2753e3ce;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.08);    
+}
+
+.logo {
+    color: white;
+    font-family : 'Kola' , Arial, sans-serif;
+    font-weight: bold;
+    font-size: 2.2rem;
+}
+
+.nav-links {
+    display: flex;
+    list-style: none;
+    gap: 1.5rem;
+}
+
+.nav-links a {
+    color: white;
+    font-weight: bold;
+    text-decoration: none;
+    font-size: 1.1rem;
+}
+
+.nav-links a:hover {
+    color: #6cb2eb;
+}
+
+/* ===== SECTIONS ===== */
+.section {
+    max-width: 1000px;
+    background-color: aliceblue;
+    border-radius: 20px;
+    margin: 0 auto;
+    padding: 4rem 1.5rem;
+}
+
+.hero {
+    text-align: center;
+    padding-top: 6rem;
+    padding-bottom: 6rem;
+    height: 80vh;
+    
+}
+
+.profile-pic {
+    width: 250px;
+    height: 250px;
+    border-radius: 50%;              /* rend l'image ronde */
+    object-fit: cover;               /* évite la déformation si l'image n'est pas carrée */
+    margin-bottom: 1.5rem;
+    border: 4px solid #2753e3;
+}
+
+.hero h1 {
+    font-size: 2rem;
+    margin-bottom: 1rem;
+    font-family : 'Zodiak' , Arial, sans-serif;
+}
+
+.hero p {
+    font-size: 1.1rem;
+    color: #555;
+    max-width: 600px;
+    margin: 0 auto 2rem auto;
+}
+
+.btn {
+    display: inline-block;
+    padding: 0.7rem 1.5rem;
+    background-color: #1f2933;
+    color: white;
+    text-decoration: none;
+    border-radius: 6px;
+    transition: background-color 0.2s ease;
+}
+
+.btn:hover {
+    background-color: #6cb2eb;
+}
+
+h2 {
+    font-size: 2rem;
+    margin-bottom: 1.5rem;
+    border-bottom: 3px solid #6cb2eb;
+    font-family : 'Kola' , Arial, sans-serif;
+    display: inline-block;
+}
+
+h3 {
+    font-size: 1.3rem;
+    margin-top: 0.5rem;
+    margin-bottom: 0.5rem;
+    font-weight: bold;
+}
+
+/* ===== PROJETS ===== */
+.projets-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 1.5rem;
+    margin-top: 1.5rem;
+}
+
+.projet-card {
+    background: white;
+    padding: 1.5rem;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+}
+
+/* ===== CONTACT ===== */
+#contact ul {
+    list-style: none;
+    margin-top: 1rem;
+}
+
+#contact li {
+    margin-bottom: 0.5rem;
+}
+
+/* ===== FOOTER ===== */
+footer {
+    text-align: center;
+    padding: 1.5rem;
+    color: #888;
+    font-size: 0.9rem;
+}
