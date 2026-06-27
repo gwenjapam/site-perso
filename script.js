@@ -19,8 +19,8 @@ document.addEventListener('mousemove', (e) => {
 // boucle d'animation : fait "rattraper" la position du cercle vers la souris
 function animateTrail() {
     // 0.15 = vitesse de rattrapage (plus petit = traînée plus longue/lente)
-    trailX += (mouseX - trailX) * 0.15;
-    trailY += (mouseY - trailY) * 0.15;
+    trailX += (mouseX - trailX) * 0.25;
+    trailY += (mouseY - trailY) * 0.25;
 
     trail.style.left = trailX + 'px';
     trail.style.top = trailY + 'px';

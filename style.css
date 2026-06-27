@@ -80,7 +80,11 @@ box-shadow: 0 4px 20px rgba(0, 0, 0, 0.12);
 text-align: center;
 padding-top: 6rem;
 padding-bottom: 6rem;
-height: 80vh;
+min-height: 80vh;   /* au lieu de height: 80vh */
+display: flex;
+flex-direction: column;
+justify-content: center;
+align-items: center;
 }
 .profile-pic {
 width: 250px;
@@ -96,16 +100,18 @@ margin-bottom: 1rem;
 font-family : 'Zodiak' , Arial, sans-serif;
 }
 .hero p {
-font-size: 1.1rem;
+font-size: 1.2rem;
 color: #555;
 max-width: 600px;
 margin: 0 auto 2rem auto;
 }
 .btn {
 display: inline-block;
+font-size: 1rem;
+font-family: 'Kola';
 padding: 0.7rem 1.5rem;
 background-color: #1f2933;
-color: white;
+color: rgb(230, 241, 255);
 text-decoration: none;
 border-radius: 6px;
 transition: background-color 0.2s ease;
@@ -160,6 +166,24 @@ margin-top: 1rem;
 #contact li {
 margin-bottom: 0.5rem;
 }
+
+.social-links {
+display: flex;
+gap: 1.2rem;
+margin-top: 1.5rem;
+}
+.social-links a {
+transition: transform 0.2s ease;
+}
+.social-links a:hover {
+transform: translateY(-3px);
+}
+.social-links img {
+width: 36px;
+height: 36px;
+object-fit: contain;
+}
+
 /* ===== FOOTER ===== */
 footer {
 text-align: center;
@@ -180,7 +204,7 @@ left: 0;
 width: 24px;
 height: 24px;
 border-radius: 50%;
-background-color: #2753e3;
+background-color: #031b6a;
 opacity: 0.5;
 pointer-events: none;   /* le cercle ne doit jamais bloquer les clics */
 transform: translate(-50%, -50%);
